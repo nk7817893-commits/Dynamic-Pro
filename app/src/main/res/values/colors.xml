@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0D0F14</color>
+    <color name="surface_dark">#161A22</color>
+    <color name="surface_variant">#1F2532</color>
+    <color name="primary_accent">#6C8CFF</color>
+    <color name="primary_container">#233056</color>
+    <color name="secondary_accent">#34D399</color>
+    <color name="warning_amber">#FBBF24</color>
+    <color name="error_red">#F87171</color>
+    <color name="text_primary">#F3F4F6</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="stroke_subtle">#2A3142</color>
+
+    <color name="island_black">#FF000000</color>
+    <color name="island_stroke">#33FFFFFF</color>
+    <color name="island_call_green">#22C55E</color>
+    <color name="island_music_accent">#A78BFA</color>
+</resources>

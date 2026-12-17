@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IslandPro</string>
+    <string name="offline_badge">100% Offline • Zero Network</string>
+
+    <string name="accessibility_service_label">IslandPro Dynamic Island</string>
+    <string name="accessibility_service_description">Renders the offline Dynamic Island overlay around the camera cutout for notifications, music playback, and active calls. Cannot read screen content.</string>
+    <string name="notification_service_label">IslandPro Notification &amp; Media Listener</string>
+
+    <string name="fgs_channel_name">IslandPro Background Monitor</string>
+    <string name="fgs_channel_desc">Keeps music, call, and notification monitoring active offline without dying when the app is closed.</string>
+    <string name="fgs_notif_title">IslandPro Active (Offline)</string>
+    <string name="fgs_notif_text">Ready for calls, music, and allowed notifications.</string>
+
+    <string name="nav_dashboard">Island Setup</string>
+    <string name="nav_allowed_apps">Allowed Apps</string>
+
+    <string name="section_permissions">Required Permissions &amp; Reliability</string>
+    <string name="perm_accessibility_title">Accessibility Overlay</string>
+    <string name="perm_accessibility_desc">Keeps the island alive even when MainActivity is closed.</string>
+    <string name="perm_notification_title">Notification &amp; Media Access</string>
+    <string name="perm_notification_desc">Detects allowed notifications, music playback, and VoIP calls without cancelling system alerts.</string>
+    <string name="perm_battery_title">Ignore Battery Optimization</string>
+    <string name="perm_battery_desc">Prevents Android from killing the background monitor.</string>
+    <string name="perm_autostart_title">MIUI / HyperOS Autostart</string>
+    <string name="perm_autostart_desc">Essential on Xiaomi, Redmi, and POCO devices to survive app swipe-away.</string>
+    <string name="perm_runtime_title">Phone &amp; Notification Permissions</string>
+    <string name="perm_runtime_desc">Grants READ_PHONE_STATE for cellular calls and foreground notification permission.</string>
+
+    <string name="btn_enable">Enable</string>
+    <string name="btn_enabled">Enabled</string>
+    <string name="btn_open_settings">Open</string>
+    <string name="btn_grant">Grant</string>
+
+    <string name="section_behavior">Smart Behavior &amp; Geometry</string>
+    <string name="label_duration">Notification Display Duration</string>
+    <string name="label_x_offset">Horizontal Offset (X)</string>
+    <string name="label_y_offset">Vertical Offset (Y)</string>
+    <string name="label_width">Compact Pill Width</string>
+    <string name="label_height">Compact Pill Height</string>
+    <string name="btn_reset_geometry">Reset Geometry</string>
+    <string name="btn_test_notification">Test Island Popup</string>
+
+    <string name="allowed_apps_hint">Choose which apps trigger the Dynamic Island. Notifications remain visible in your system shade &amp; badges.</string>
+    <string name="search_apps_hint">Search apps or package name…</string>
+    <string name="chip_all_apps">All Apps</string>
+    <string name="chip_selected_only">Selected Only</string>
+    <string name="chip_enable_common">Enable Common</string>
+    <string name="chip_clear_all">Clear All</string>
+    <string name="loading_apps">Scanning installed apps offline…</string>
+    <string name="no_apps_found">No matching apps found.</string>
+
+    <string name="test_notif_title">IslandPro Offline Test</string>
+    <string name="test_notif_text">Swipe up to dismiss early, or wait for your configured timer.</string>
+    <string name="call_ongoing">Ongoing Call</string>
+    <string name="call_ringing">Incoming Call</string>
+    <string name="unknown_caller">Active Call</string>
+    <string name="autostart_fallback">Opening App Info — enable Autostart / Background permissions if your OEM provides them.</string>
+</resources>
